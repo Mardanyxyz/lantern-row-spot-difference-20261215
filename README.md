@@ -1,5 +1,8 @@
 # 🏮 Lantern Row — a spot-the-difference game
 
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Mardanyxyz/lantern-row-spot-difference-20261215/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Mardanyxyz/lantern-row-spot-difference-20261215/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-spot--the--difference-ff8fab)](https://make.fun/competitions/best-spot-the-difference-game-20261215-0400)
 [![License: MIT](https://img.shields.io/badge/license-MIT-4ecdc4)](LICENSE)
 [![No build step](https://img.shields.io/badge/build-none-ffd166)](#play-it)
